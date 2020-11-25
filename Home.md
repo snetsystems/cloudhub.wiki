@@ -1,2 +1,2 @@
-Welcome to the SCMP wiki!
+Welcome to the Cloudhub wiki!
 
